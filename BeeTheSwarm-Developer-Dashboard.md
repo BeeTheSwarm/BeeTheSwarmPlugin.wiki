@@ -10,3 +10,5 @@ Let`s start.
 
 On *Register Page* fill all fields and then click on *Sign Up* button
 
+https://i.gyazo.com/dea2d9e7e1efc511c9a902fdd9960897.png
+
