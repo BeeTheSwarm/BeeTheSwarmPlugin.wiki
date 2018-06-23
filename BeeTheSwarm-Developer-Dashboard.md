@@ -32,3 +32,8 @@ Now you need to insert it into the plugin settings.(link)
 
 1.  *Edit Game* ![](https://i.gyazo.com/a3b9ae51607a7113c35b2f7c6ed4a55d.png) 
 
+In this page you can change *App Title*, *Description* and *Refresh token*
+
+![](https://i.gyazo.com/6f65d04086633f20235f90b0fc297a58.png)
+
+
