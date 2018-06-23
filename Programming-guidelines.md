@@ -2,7 +2,7 @@
 
 If you want to use the call of our plugin in the script, be sure to add this code:
 
-`using BTS`
+`using BTS;`
 
 In the first scene that is loaded, when your game is opened, add the following code to and object that is enabled in the scene
 ```#!C#
