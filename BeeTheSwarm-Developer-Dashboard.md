@@ -30,6 +30,5 @@ Now you need to insert it into the plugin settings.(link)
 
 ### App Settings ### 
 
-
-1. # Edit Game #![](https://i.gyazo.com/a3b9ae51607a7113c35b2f7c6ed4a55d.png) 
+1.  *Edit Game* ![](https://i.gyazo.com/a3b9ae51607a7113c35b2f7c6ed4a55d.png) 
 
