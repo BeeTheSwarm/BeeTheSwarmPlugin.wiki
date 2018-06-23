@@ -14,4 +14,4 @@ Instagram: @beetheswarm
 
 Twitter: @beetheswarm
 
-If you have any questions, or you can't find what you're looking for, check out
+If you have any questions, or you can't find what you're looking for, check out [Getting Started](https://github.com/BeeTheSwarm/BeeTheSwarmPlugin/wiki/Getting-Started) guide.
