@@ -53,4 +53,29 @@ On this page you can set:
 
 To change this limits, click on button *Edit setting* ![](https://i.gyazo.com/320d5613b6b9ac3895468c1bccccb763.png)
 
+3. *Manage events* ![](https://i.gyazo.com/9fbe542acb2ac3024cb684f464f793bc.png)
+
+On this page, you can create events for your game by clicking on button *+add event*
+
+![](https://i.gyazo.com/727a2463fcf8a59243bf98a986d97cd0.png)
+
+Use this if you want to reward players a certain number of bees for complete some event.
+
+For example, your game is Match-3 with many levels. Each level player can complete on 1,2,3 stars. For each star on each level you can set certain reward of bees, like 1 star - 1 bees, 2 star - 3 bees, 3 star - 5 bees.
+Let`s do this. Fill *Value* and *Refresh(Days)* 
+
+![](https://i.gyazo.com/c8ba219ce8926b88c12561457cfa9a3c.png)
+
+When complete, click on *Save*. 
+
+![](https://i.gyazo.com/0a743d6338289175978b3f9cba9283bb.png)
+
+Click on *Manage rewards* ![](https://i.gyazo.com/91c9a8216e046c9b4c03e2df1e6f095c.png) for set certain reward of bees.
+
+
+
+
+
+
+
 
