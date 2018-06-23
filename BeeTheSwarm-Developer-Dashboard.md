@@ -1,4 +1,4 @@
-To use BeeTheSwarm Plugin in your games, you need to register in BeeTheSwarm Developer Dashboard, then create "App Token".
+To use BeeTheSwarm Plugin in your games, you need to register in BeeTheSwarm Developer Dashboard, then create "Game Token".
 
 Let`s start.
 
@@ -20,26 +20,31 @@ On *Register Page* fill all fields and then click on *Sign Up* button
 
 After complete registration you go to the main page. 
 
-2. To register your App in BeeTheSwarm, click on *Add* button
+2. To register your Game in BeeTheSwarm, click on *Add* button
 
 ![](https://i.gyazo.com/f4b94fb7c260698b5d1c5bdef2c8979d.png)
 
-Fill your *App Title* and *Description* and then click on *Save* button
+Fill your *Game Title* and *Description* and then click on *Save* button
 
 ![](https://i.gyazo.com/a546e09d59ef93c9e32ee2ce7e4a0f96.png)
 
-If succeeded, you will redirected to page *Games*. *App Token* was generated for your game. 
+If succeeded, you will redirected to page *Games*. *Game Token* was generated for your game. 
 
 ![](https://i.gyazo.com/c6a8ea67b5f8d886ef59b23567ccd9f9.png)
 
 Now you need to insert it into the plugin settings.(link)
 
-### App Settings ### 
+### Game Settings ### 
 
 1.  *Edit Game* ![](https://i.gyazo.com/a3b9ae51607a7113c35b2f7c6ed4a55d.png) 
 
-In this page you can change *App Title*, *Description* and *Refresh token*
+On this page you can change *App Title*, *Description* and *Refresh token*
 
 ![](https://i.gyazo.com/6f65d04086633f20235f90b0fc297a58.png)
+
+2. *Manage Game Settings* ![](https://i.gyazo.com/a40d5ccd7e5057b3dd2e8ca139088981.png)
+
+On this page you can set:
+   * Game bees limit: the number of bees that players can earn in your game. Note that the maximum number of bees is 10000. to increase this value, please, contact us by [email](developer@beetheswarm.com)
 
 
