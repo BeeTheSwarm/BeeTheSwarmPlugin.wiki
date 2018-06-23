@@ -72,7 +72,15 @@ When complete, click on *Save*.
 
 Click on *Manage rewards* ![](https://i.gyazo.com/91c9a8216e046c9b4c03e2df1e6f095c.png) for set certain reward of bees.
 
+Click on *Add reward.In popup fill "Score" and *Reward*. 
 
+![](https://i.gyazo.com/1ddde66ed912cbf35e91d7c24818a947.png)
+
+Do it as many times as necessary. When finished, it will look something like this.
+
+![](https://i.gyazo.com/a5530fef8260afa69c21625f9ebde719.png)
+
+To finish customizing the events, go here.
 
 
 
