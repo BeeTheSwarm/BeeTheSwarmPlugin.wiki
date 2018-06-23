@@ -14,7 +14,7 @@ Second step is to provide basic settings to BeeTheSwarm Plugin.
 
 You need to create *Game Token* and setup settings in [BeeTheSwarm Developer Dashboard](https://github.com/BeeTheSwarm/BeeTheSwarmPlugin/wiki/BeeTheSwarm-Developer-Dashboard)
 
-When complete setup in *BeeTheSwarm Developer Dashboard* go to next step: [https://github.com/BeeTheSwarm/BeeTheSwarmPlugin/wiki/Programming-guidelines](Programming Guidelines)
+When complete setup in *BeeTheSwarm Developer Dashboard* go to next step: [Programming Gudelines](https://github.com/BeeTheSwarm/BeeTheSwarmPlugin/wiki/Programming-guidelines)
 
 
 
