@@ -6,3 +6,4 @@ BTSPlugin.Init(" *your Game Token* ", () => {
 
         });
 ```
+*your Game Token* you created 
