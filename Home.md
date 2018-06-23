@@ -13,3 +13,5 @@ Facebook: facebook.com/beetheswarm
 Instagram: @beetheswarm 
 
 Twitter: @beetheswarm
+
+If you have any questions, or you can't find what you're looking for, check out
