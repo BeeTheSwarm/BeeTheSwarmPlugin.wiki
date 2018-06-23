@@ -22,4 +22,6 @@ Fill your *App Title* and *Description* and then click on *Save* button
 
 ![](https://i.gyazo.com/a546e09d59ef93c9e32ee2ce7e4a0f96.png)
 
+If succeeded, you will redirected to page *Games*. *App Token* was generated for your game. 
 
+![](https://i.gyazo.com/c6a8ea67b5f8d886ef59b23567ccd9f9.png)
