@@ -32,7 +32,7 @@ If succeeded, you will redirected to page *Games*. *Game Token* was generated fo
 
 ![](https://i.gyazo.com/c6a8ea67b5f8d886ef59b23567ccd9f9.png)
 
-Now you need to insert it into the plugin settings.How to do this, use [Programming Guidelines](https://github.com/BeeTheSwarm/BeeTheSwarmPlugin/wiki/Programming-guidelines).
+Now you need to insert it into the plugin settings. To do this, use [Programming Guidelines](https://github.com/BeeTheSwarm/BeeTheSwarmPlugin/wiki/Programming-guidelines).
 
 ### Game Settings ### 
 
