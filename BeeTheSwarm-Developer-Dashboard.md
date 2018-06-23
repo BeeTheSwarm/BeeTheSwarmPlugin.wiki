@@ -64,7 +64,7 @@ Use this if you want to reward players a certain number of bees for complete som
 For example, your game is Match-3 with many levels. Each level player can complete on 1,2,3 stars. For each star on each level you can set certain reward of bees, like 1 star - 1 bees, 2 star - 3 bees, 3 star - 5 bees.
 Let`s do this. Fill *Value* and *Refresh(Days)* 
 
-![](https://i.gyazo.com/c8ba219ce8926b88c12561457cfa9a3c.png)
+![](https://i.gyazo.com/25bd137f3aaba9320979f445945a5b96.png)
 
 When complete, click on *Save*. 
 
