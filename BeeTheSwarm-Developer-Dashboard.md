@@ -26,4 +26,4 @@ If succeeded, you will redirected to page *Games*. *App Token* was generated for
 
 ![](https://i.gyazo.com/c6a8ea67b5f8d886ef59b23567ccd9f9.png)
 
-Now you need to insert it into the plugin settings.
+Now you need to insert it into the plugin settings.(link)
