@@ -6,4 +6,4 @@ BTSPlugin.Init(" *your Game Token* ", () => {
 
         });
 ```
-*your Game Token* you created 
+*your Game Token* you created [here](https://github.com/BeeTheSwarm/BeeTheSwarmPlugin/wiki/BeeTheSwarm-Developer-Dashboard).
