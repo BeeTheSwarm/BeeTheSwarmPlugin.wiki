@@ -12,3 +12,14 @@ On *Register Page* fill all fields and then click on *Sign Up* button
 
 ![](https://i.gyazo.com/dea2d9e7e1efc511c9a902fdd9960897.png)
 
+After complete registration you go to the main page. 
+
+2. To register your App in BeeTheSwarm, click on *Add* button
+
+![](https://i.gyazo.com/f4b94fb7c260698b5d1c5bdef2c8979d.png)
+
+Fill your *App Title* and *Description* and then click on *Save* button
+
+![](https://i.gyazo.com/a546e09d59ef93c9e32ee2ce7e4a0f96.png)
+
+
