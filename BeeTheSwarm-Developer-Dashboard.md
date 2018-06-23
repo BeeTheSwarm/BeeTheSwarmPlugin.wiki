@@ -6,7 +6,7 @@ Let`s start.
 
 1. Go to website: [BeeTheSwarm Developer Dashboard](https://partners.beetheswarm.com). Create you developer account by clicking on *Sign Up* Button
 
-![1](https://www.evernote.com/shard/s463/sh/ee05a56f-6a88-4fa5-9869-37413fa7e5c4/3df7fa3acf7407c36e68733727192913)
+![](https://gyazo.com/cdfa289b954360e446fa386e7c8cb4d5)
 
 On *Register Page* fill all fields and then click on *Sign Up* button
 
