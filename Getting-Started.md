@@ -1,0 +1,17 @@
+### BeeTheSwarm Plugin Installation ### 
+
+Start With Unity package import.
+
+Open your Unity project, then double click on the downloaded *unitypackage* file for the version of Unity you`re using.
+
+The following import package screen will come. Press *Import*.
+
+(NEED SCREEN IMPORTING PLUGIN FILES)
+
+That is it. Plugin installation complete.
+
+Second step is to provide basic settings to BeeTheSwarm Plugin.
+
+You need to create *App Token* and setup settings in BeeTheSwarm Developer Dashboard
+
+
