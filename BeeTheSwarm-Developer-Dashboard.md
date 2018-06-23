@@ -82,7 +82,9 @@ Do it as many times as necessary. When finished, it will look something like thi
 
 To finish customizing the events, go here.
 
+You can make as many events as you need.
 
+![](https://i.gyazo.com/ee1581357546ec2baa958baae721c201.png)
 
 
 
