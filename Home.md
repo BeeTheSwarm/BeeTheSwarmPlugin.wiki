@@ -7,6 +7,8 @@ Bee The Swarm is dedicated to creating a network where people don’t just see t
 Follow the Bee the Swarm community on your favorite Social Media Network!
 
 Website: http://www.beetheswarm.com/
+
 Facebook: facebook.com/beetheswarm
-Instagram: @beetheswarm
+
+Instagram: @beetheswarm 
 Twitter: @beetheswarm
