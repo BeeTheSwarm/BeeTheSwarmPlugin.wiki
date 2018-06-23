@@ -86,6 +86,6 @@ You can make as many events as you need.
 
 ![](https://i.gyazo.com/ee1581357546ec2baa958baae721c201.png)
 
-
+*Refresh(Days)*: if you want to reward the player with bees again after a certain time, use this field.
 
 
