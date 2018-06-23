@@ -10,6 +10,12 @@ Let`s start.
 
 On *Register Page* fill all fields and then click on *Sign Up* button
 
+1. Company/Developer *name*
+
+2. Company/Developer *email*
+
+3. *Password* and *Confirm Password*. These 2 fields must match.
+
 ![](https://i.gyazo.com/dea2d9e7e1efc511c9a902fdd9960897.png)
 
 After complete registration you go to the main page. 
