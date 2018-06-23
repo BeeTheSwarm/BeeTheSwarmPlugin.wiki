@@ -88,6 +88,8 @@ You can make as many events as you need.
 
 ![](https://i.gyazo.com/ee1581357546ec2baa958baae721c201.png)
 
+This completes the BeeTheSwarm Developer Dashboard setup. Let's go back to Unity and start programming.
 
+Next step goes 
 
 
