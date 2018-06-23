@@ -44,7 +44,13 @@ On this page you can change *App Title*, *Description* and *Refresh token*
 
 2. *Manage Game Settings* ![](https://i.gyazo.com/a40d5ccd7e5057b3dd2e8ca139088981.png)
 
+![](https://i.gyazo.com/e55a7531f51b4c95739b0ce0bcb29ca4.png)
+
 On this page you can set:
-   * Game bees limit: the number of bees that players can earn in your game. Note that the maximum number of bees is 10000. to increase this value, please, contact us by [email](developer@beetheswarm.com)
+   * Game bees limit: the number of bees that players can earn in your game. Note that the maximum number of bees is 10000. To increase this value, please, contact us by email: developer@beetheswarm.com
+   * Daily bees limit: the number of bees that players can earn daily. Note that daily bees limit is 1000. To increase this value, please, contact us.
+   * Transaction limit: the number of bees that players can earn by transaction. Transaction limit is 10. 
+
+To change this limits, click on button *Edit setting* ![](https://i.gyazo.com/320d5613b6b9ac3895468c1bccccb763.png)
 
 
