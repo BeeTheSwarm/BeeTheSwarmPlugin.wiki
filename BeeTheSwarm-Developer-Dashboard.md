@@ -90,6 +90,6 @@ You can make as many events as you need.
 
 This completes the BeeTheSwarm Developer Dashboard setup. Let's go back to Unity and start programming.
 
-Next step goes 
+Next step goes [here](https://github.com/BeeTheSwarm/BeeTheSwarmPlugin/wiki/Getting-Started)
 
 
