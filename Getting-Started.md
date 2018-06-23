@@ -12,6 +12,6 @@ That is it. Plugin installation complete.
 
 Second step is to provide basic settings to BeeTheSwarm Plugin.
 
-You need to create *App Token* and setup settings in ![BeeTheSwarm Developer Dashboard](https://github.com/BeeTheSwarm/BeeTheSwarmPlugin/wiki/BeeTheSwarm-Developer-Dashboard)
+You need to create *App Token* and setup settings in [BeeTheSwarm Developer Dashboard](https://github.com/BeeTheSwarm/BeeTheSwarmPlugin/wiki/BeeTheSwarm-Developer-Dashboard)
 
 
