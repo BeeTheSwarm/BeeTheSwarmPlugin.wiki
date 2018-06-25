@@ -1,10 +1,10 @@
 ### Programming guidelines ### 
 
-If you want to use the call of our plugin in the script, be sure to add this code:
+All BeeTheSwarm API is available inside the BTS namespace, so make sure you add the following directive before referring to any Bee The Swarm API:
 
 `using BTS;`
 
-In the first scene that is loaded, when your game is opened, add the following code to and object that is enabled in the scene
+First of all, you need to Init plugin, our recommendation is to do it on your game start.
 ```#!C#
 void Start(){
 BTSPlugin.Init(" *your Game Token* ", () => {
@@ -14,11 +14,11 @@ BTSPlugin.Init(" *your Game Token* ", () => {
 ```
 *your Game Token* you created [here](https://github.com/BeeTheSwarm/BeeTheSwarmPlugin/wiki/BeeTheSwarm-Developer-Dashboard).
 
-Now we are done with BeeTheSwarm Plugin initialization and are ready to setup events tracking.
+Now we are done with BeeTheSwarm Plugin initialization and are ready to set up the events tracking.
 
-* Show Plugin in Game *
+* Show Plugin in Game UI*
 
-For showing BeeTheSwarm Plugin in your game, use this code
+For showing BeeTheSwarm Plugin UI in your game, use this code
 
 ```
 BTSPlugin.Show();
@@ -34,7 +34,7 @@ BTSPlugin.ShowUserBeesCount();
 
 *Check login in BeeTheSwarm Plugin*
 
-To check if the player login in BeeTheSwarm plugin, see the code snippet below
+To check if the player logged in BeeTheSwarm plugin, see the code snippet below
 
 ```
 BTSPlugin.IsUserLoggedIn()
@@ -43,7 +43,7 @@ value can be *true* or *false*
 
 *login/logout events in BeeTheSwarm plugin*
 
-If you need to do something, when player login/logout BeeTheSwarm plugin, use this events:
+If you need to do something, when player login/logout BeeTheSwarm plugin, use the following events:
 
 ```
 BTSPlugin.OnUserLoggedIn
