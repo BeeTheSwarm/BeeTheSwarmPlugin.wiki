@@ -71,3 +71,13 @@ BTSPlugin.AddChest(count => {
 ```
 
 *count* - the number of chests that the player has + 1 new chest
+
+For showing how much chests players have in BeeTheSwarm Social Network, use this code:
+
+```
+BTSPlugin.GetChest(count => {
+                
+            });
+```
+
+*count* - the number of chests that the player has.
