@@ -80,4 +80,4 @@ BTSPlugin.GetChest(count => {
             });
 ```
 
-*count* - the number of chests that the player has.
+*count* - the number of chests that the player has become.
