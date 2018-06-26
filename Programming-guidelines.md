@@ -16,7 +16,7 @@ BTSPlugin.Init(" *your Game Token* ", () => {
 
 Now we are done with BeeTheSwarm Plugin initialization and are ready to set up the events tracking.
 
-* Show Plugin in Game UI*
+* Show Plugin in Game UI *
 
 For showing BeeTheSwarm Plugin UI in your game, use this code
 
@@ -32,7 +32,7 @@ For showing how much bees players have in BeeTheSwarm Social Network, use this c
 BTSPlugin.ShowUserBeesCount();
 ```
 
-*Check login in BeeTheSwarm Plugin*
+* Check login in BeeTheSwarm Plugin *
 
 To check if the player logged in BeeTheSwarm plugin, see the code snippet below
 
