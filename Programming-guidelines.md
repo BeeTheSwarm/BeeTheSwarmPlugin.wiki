@@ -98,4 +98,8 @@ BTSPlugin.OpenChest((list, winId) => {
 ```
 *note* : in `list`  - you get 3 chests with random bees rewards. `winID` - contains the index of the array `list`, which is equal to the chest, from which the reward of bees will be added.
 
+In order to use the events described in [BeeTheSwarm Developer Dashboard](https://github.com/BeeTheSwarm/BeeTheSwarmPlugin/wiki/BeeTheSwarm-Developer-Dashboard) , use this method:
 
+```
+
+```
