@@ -58,3 +58,16 @@ If you need to do something, when player login/logout BeeTheSwarm plugin, use th
 BTSPlugin.OnUserLoggedIn
 BTSPlugin.OnUserLoggedOut
 ```
+
+In BTS Social Network Plugin implemented a system of bee awards, which the player can receive in random values from the chest.
+
+To add a chest to the player for coompleting the task, see the code snippet below
+
+```
+BTSPlugin.AddChest(count => {
+                
+            });
+
+```
+
+*count* - the number of chests that the player has + 1 new chest
