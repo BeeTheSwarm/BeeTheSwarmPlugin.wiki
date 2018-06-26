@@ -81,3 +81,19 @@ BTSPlugin.GetChest(count => {
 ```
 
 *count* - the number of chests that the player has become.
+
+When you want to reawrd the player with a chest with a random number of bees, use this code
+
+```
+private List<BTS.ChestReward> m_chestRewards;
+private int m_winReward;
+
+...
+
+BTSPlugin.OpenChest((list, winId) => {
+            m_chestRewards = list;
+            m_winReward = winId;
+            
+        });
+```
+*note* : in `list`  - you get 3 chests with random bees rewards. `winID` - contains the index of the array `list`, which is equal to the chest, from which the reward of bees will be added.
