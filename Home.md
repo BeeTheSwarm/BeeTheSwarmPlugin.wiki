@@ -14,9 +14,6 @@ Instagram: @beetheswarm
 
 Twitter: @beetheswarm
 
-If you have any questions, or you can't find what you're looking for, check out [Getting Started](https://github.com/BeeTheSwarm/BeeTheSwarmPlugin/wiki/Getting-Started) guide.
-
-
 ### BeeTheSwarm Plugin Installation ### 
 You can get latest BeeTheSwarm plugin version from the AssetStore.
 (ASSET STORE LINKE NEEDED)
